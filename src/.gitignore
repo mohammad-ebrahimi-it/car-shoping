@@ -1,26 +1,27 @@
+# Go
 *.exe
 *.exe~
 *.dill
 *.so
 *.dylib
-
-
-
-
-
-
-
-
-
-
 *.test
-
-
-
-
-
 *.out
-
 go.work
 
+# Logs and runtime data
 *.log
+logs/
+tmp/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Local IDE / OS files
+.idea/
+.vscode/
+.DS_Store
